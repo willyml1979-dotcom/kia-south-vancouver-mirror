@@ -1,7 +1,7 @@
 {
   "dealership": "Kia South Vancouver",
-  "generated_at": "2026-12-10T02:48:39",
-  "vehicle_count": 245,
+  "generated_at": "2026-12-10T03:28:50",
+  "vehicle_count": 256,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -853,17 +853,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Carnival EX | Multi-Zone Climate Control",
-      "vin": "KNDNC5K34T6646130",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/debee8b3468d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 51380.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia EV4 GT-Line Limited | Remote Smart Parking Assist 2",
       "vin": "KNAD54D31T6014616",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/0fa80c7f58b1.html",
@@ -894,17 +883,6 @@
       "model": "K4",
       "condition": "new",
       "price": 34880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 Hatchback LX | Lane Following Assist",
-      "vin": "3KPFT5DE0TE429915",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/a78a9126551b.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27080.0,
       "price_currency": "CAD"
     },
     {
@@ -963,17 +941,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV WIND+ | Heated front seats | FLASH SALE!",
-      "vin": "KNDCR3L1XT5145983",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/3f31f0379a0d.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 50980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Niro EV Wind+ | Lane Keeping Assist | FLASH SALE!",
       "vin": "KNDCR3L17T5148162",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/4e97aaad1480.html",
@@ -988,17 +955,6 @@
       "name": "2026 Kia Niro EV Wind+ | Heated front seats | FLASH SALE!",
       "vin": "KNDCR3L18T5148249",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/55ce6b28e5c0.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 50980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV WIND+| Wireless phone charger | Heat pump",
-      "vin": "KNDCR3L16T5149397",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/e40bfdb11bc2.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
@@ -1151,17 +1107,6 @@
     },
     {
       "name": "2026 Kia Niro EV WIND+ | Heat pump | Smart power liftgate",
-      "vin": "KNDCR3L15T5157992",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6ca3a3ff9a56.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 50980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV WIND+ | Heat pump | Smart power liftgate",
       "vin": "KNDCR3L16T5157936",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/d49743cb96c1.html",
       "year": 2026,
@@ -1261,17 +1206,6 @@
     },
     {
       "name": "2026 Kia Niro EV Wind+  | Kia connect | Smart power liftgate",
-      "vin": "KNDCR3L11T5158430",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/94e0f7ce646b.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 50980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV Wind+  | Kia connect | Smart power liftgate",
       "vin": "KNDCR3L18T5158442",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/f77671824dcf.html",
       "year": 2026,
@@ -1337,14 +1271,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV WAVE | Head-up display",
-      "vin": "KNDCT3L19T5162663",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/86abf10c8021.html",
+      "name": "2026 Kia Seltos X-Line | Lane Keeping Assist | FLASH SALE!",
+      "vin": "KNDETCA71T7876288",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/7eafd98c3dc8.html",
       "year": 2026,
       "make": "Kia",
-      "model": "Niro EV",
+      "model": "Seltos",
       "condition": "new",
-      "price": 55980.0,
+      "price": 35888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Seltos SX | FLASH SALE!",
+      "vin": "KNDETCA7XT7886222",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/afcd397db57e.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 32888.0,
       "price_currency": "CAD"
     },
     {
@@ -1376,17 +1321,6 @@
       "year": 2026,
       "make": "Kia",
       "model": "Sorento Hybrid HEV",
-      "condition": "new",
-      "price": 46180.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sorento Hybrid LX | Smart Key & Push Button Start",
-      "vin": "KNDRFDJG0T5559533",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/cc5ec040c645.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Hybrid",
       "condition": "new",
       "price": 46180.0,
       "price_currency": "CAD"
@@ -1488,17 +1422,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 42730.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX Premium| Heated Steering Wheels",
-      "vin": "KNDPVCDF8T7467758",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/ff2a3a13e0f3.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 44730.0,
       "price_currency": "CAD"
     },
     {
@@ -1734,17 +1657,6 @@
     },
     {
       "name": "2026 Kia Sportage LX | Kia Connect",
-      "vin": "KNDPU3DF8T7529632",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/eb547614b028.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 34830.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage LX | Kia Connect",
       "vin": "KNDPU3DF3T7529571",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6f6bcca21070.html",
       "year": 2026,
@@ -1887,17 +1799,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX Premium  | Heated Seats | AWD",
-      "vin": "KNDPVCDF9T7501061",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/83b8e6a892ad.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 44695.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX | Blind-Spot Monitoring",
       "vin": "KNDPVCDF2T7541689",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6e80974c8447.html",
@@ -1953,9 +1854,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival Hybrid SX",
+      "name": "2027 Kia Carnival Hybrid SX | Power Liftgate",
       "vin": "KNDNE5KA5V6243673",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/eb5dae16952d.html",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/a7b60f485e73.html",
       "year": 2027,
       "make": "Kia",
       "model": "Carnival Hybrid",
@@ -1964,14 +1865,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival SX | Heated & Ventilated Front Seats",
-      "vin": "KNDNE5K31V6665585",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/c6c22ffb78f6.html",
+      "name": "2027 Kia Carnival Hybrid SX+ | Blind-Spot View Monitor",
+      "vin": "KNDNE5KA1V6243752",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/9e9b6d545a5b.html",
       "year": 2027,
       "make": "Kia",
-      "model": "Carnival",
+      "model": "Carnival Hybrid",
       "condition": "new",
-      "price": 56480.0,
+      "price": 61230.0,
       "price_currency": "CAD"
     },
     {
@@ -2008,6 +1909,48 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia Carnival LX+ | Lane Following Assist",
+      "vin": "KNDNB5K31V6680631",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/04b6d375f3f5.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new",
+      "price": 48830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival EX | Lane Keeping Assist",
+      "vin": "KNDNC5K30V6680620",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/98bf362798b3.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new",
+      "price": 51730.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival LX | Rear Occupant Alert",
+      "vin": "KNDNB5K38V6680562",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/2500a6375379.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new",
+      "price": 45330.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival SX+",
+      "vin": "KNDNE5K32V6672772",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/1e791b3a9001.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new"
+    },
+    {
       "name": "2027 Kia EV4 Wind | Heat Pump",
       "vin": "KNAD24D38V6024880",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/710c329abd5f.html",
@@ -2042,17 +1985,6 @@
     },
     {
       "name": "2027 Kia EV5 Wind | Smart Power Liftgate",
-      "vin": "KNDH34DA2V7064186",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/f5d9c31e5963.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "new",
-      "price": 49780.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia EV5 Wind | Smart Power Liftgate",
       "vin": "KNDH34DA3V7066027",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6e8065b16d35.html",
       "year": 2027,
@@ -2063,25 +1995,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV9 Land w/GT-Line 6P Pkg",
-      "vin": "KNDAEFS51V6088885",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/430bf4155b69.html",
+      "name": "2027 Kia EV9 Land w/GT-Line 7P Pkg | Power Liftgate",
+      "vin": "KNDAEFS55V6089764",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/f9bfac712e32.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land w/GT-Line 7P Pkg",
+      "condition": "new",
+      "price": 81780.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 Wind | Highway Driving Assist",
+      "vin": "KNDAB5S14V6089822",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/1267a677b372.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9",
+      "condition": "new",
+      "price": 65680.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 Land w/GT-Line 6P Pkg | Highway Driving Assist",
+      "vin": "KNDAEFS53V6090282",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/968677c33088.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV9 Land w/GT-Line 6P Pkg",
       "condition": "new",
-      "price": 82080.0,
+      "price": 82330.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV9 Land",
-      "vin": "KNDAFFS56V6088894",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/e345837b5a40.html",
+      "name": "2027 Kia EV9 Land | Blind-Spot View Monitor",
+      "vin": "KNDAFFS53V6090165",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/ff3746056d40.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV9 Land",
       "condition": "new",
-      "price": 67530.0,
+      "price": 67280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 Land",
+      "vin": "KNDAFFS51V6090164",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/1f39e6314768.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 Land",
+      "condition": "new",
+      "price": 67280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX | Lane Keeping Assist",
+      "vin": "3KPFX5DE0VE418243",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/9169e39d96d9.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 29830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback LX | Digital Driver Display",
+      "vin": "3KPFT5DEXVE420545",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/1eaa07f4be99.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX+ | Lane Keeping Assist",
+      "vin": "3KPFX5DE7VE443088",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/da4a3e6e2ad3.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 31580.0,
       "price_currency": "CAD"
     },
     {
@@ -2096,25 +2094,113 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 EX",
-      "vin": "3KPFX5DE0VE418243",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/4909f50237d6.html",
+      "name": "2027 Kia K4 LX | Lane Keeping Assist",
+      "vin": "3KPFT4DE8VE441629",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/b4e0b77f3161.html",
       "year": 2027,
       "make": "Kia",
       "model": "K4",
       "condition": "new",
-      "price": 29830.0,
+      "price": 26530.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 LX",
-      "vin": "3KPFT5DEXVE420545",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/77acc9f97b3f.html",
+      "name": "2027 Kia K4 GT-Line Turbo Limited | Lane Following Assist",
+      "vin": "3KPFW4DCXVE439192",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/20965f29b26b.html",
       "year": 2027,
       "make": "Kia",
       "model": "K4",
       "condition": "new",
-      "price": 27280.0,
+      "price": 37580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 EX+",
+      "vin": "3KPFU4DE8VE434192",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/967de65c015c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 30830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 EX+",
+      "vin": "3KPFU4DE2VE435581",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/c536d01cfee9.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 31080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 GT-Line Turbo Limited",
+      "vin": "3KPFW4DC4VE439141",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6c7ce7250bd3.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 37580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 EX+",
+      "vin": "3KPFU4DE2VE435354",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/9de7dd27c03c.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 31080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 GT-Line Turbo Limited",
+      "vin": "3KPFW4DC5VE438032",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/c03332cf4526.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 37580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 EX+",
+      "vin": "3KPFU4DE3VE435198",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/da4ef7cbe4df.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 31080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo | All-electric powertrain",
+      "vin": "KNCWC4U11V5069418",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/657595719f94.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo",
+      "condition": "new",
+      "price": 49280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo | All-electric powertrain",
+      "vin": "KNCWC4U12V5069413",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/a01900704a29.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo",
+      "condition": "new",
+      "price": 49280.0,
       "price_currency": "CAD"
     },
     {
@@ -2294,28 +2380,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX | Lane Keeping Assist",
-      "vin": "KNDECCD32V7059164",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/40ffd0d8e116.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX | Heated steering wheel",
-      "vin": "KNDECCD33V7059335",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/fec33a259702.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos EX | Blind-Spot Collision-Avoidance Assist",
       "vin": "KNDECCD3XV5033228",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/09fe03fc756a.html",
@@ -2338,17 +2402,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos EX Premium | Sunroof",
-      "vin": "KNDECCD37V7075649",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/d26cd5143512.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 39280.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Seltos EX Premium | Power Sunroof",
       "vin": "KNDECCD31V5051357",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6c369a2cd8a2.html",
@@ -2368,6 +2421,28 @@
       "model": "Seltos",
       "condition": "new",
       "price": 32980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Seltos LX | Forward Collision-Avoidance Assist",
+      "vin": "KNDEBCD34V5055664",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/3b382819bc6b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 32980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Seltos X-Line | Sunroof",
+      "vin": "KNDEECD75V5064030",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/9c53c432155b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 41780.0,
       "price_currency": "CAD"
     },
     {
@@ -2426,17 +2501,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid HEV EX | Synthetic leather seats",
-      "vin": "KNDPVDDG0V7441950",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/1c6f4ffde52c.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid HEV",
-      "condition": "new",
-      "price": 44180.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid EX | Lane Keeping Assist",
       "vin": "KNDPVDDG7V7452816",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/4279d9b928c3.html",
@@ -2462,17 +2526,6 @@
       "name": "2027 Kia Sportage Hybrid SX | Dual Panoramic Displays",
       "vin": "KNDPXDDG8V7462328",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/6e71ff0d8824.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX | Dual Panoramic Displays",
-      "vin": "KNDPXDDG6V7462389",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/f1559d196e6a.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Hybrid",
@@ -2558,17 +2611,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid EX Premium | Panoramic Sunroof",
-      "vin": "KNDPVDDG5V7463121",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/3dd44f82743f.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 47180.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid SX | Surround View Monitor",
       "vin": "KNDPXDDG8V7476620",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/699bd9c28928.html",
@@ -2610,6 +2652,61 @@
       "model": "Sportage Hybrid",
       "condition": "new",
       "price": 50680.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium | Dual Panoramic Display",
+      "vin": "KNDPVDDG7V7483869",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/d0c401bcb858.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 47180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium | Surround View Monitor",
+      "vin": "KNDPVDDG7V7491017",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/7f9975f3175b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 47180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium | Panoramic Sunroof",
+      "vin": "KNDPVDDG3V7484002",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/78bce617a094.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 47180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX | Smart Power Liftgate",
+      "vin": "KNDPXDDG3V7484138",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/a0c6787e5096.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50430.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX Premium | Surround View Monitor",
+      "vin": "KNDPVDDGXV7490993",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/64f045aabc38.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 47180.0,
       "price_currency": "CAD"
     },
     {
@@ -2698,6 +2795,28 @@
       "model": "Sportage",
       "condition": "new",
       "price": 48430.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage EX | Smart Power Liftgate",
+      "vin": "KNDPVCDF0V7566027",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/562d2d32a11e.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 42930.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage EX",
+      "vin": "KNDPVCDF5V7566010",
+      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/7384eb70a3cd.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 42930.0,
       "price_currency": "CAD"
     }
   ]
