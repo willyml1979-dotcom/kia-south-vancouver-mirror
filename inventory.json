@@ -1,6 +1,6 @@
 {
   "dealership": "Kia South Vancouver",
-  "generated_at": "2026-12-10T03:28:50",
+  "generated_at": "2026-12-11T00:21:26",
   "vehicle_count": 256,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -13,7 +13,7 @@
       "make": "Hyundai",
       "model": "Accent",
       "condition": "used",
-      "price": 6995.0,
+      "price": 5888.0,
       "price_currency": "CAD"
     },
     {
@@ -46,7 +46,7 @@
       "make": "BMW",
       "model": "3 Series",
       "condition": "used",
-      "price": 15995.0,
+      "price": 14888.0,
       "price_currency": "CAD"
     },
     {
@@ -292,7 +292,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Kia Optima Sedan EX Premium",
+      "name": "2020 Kia Optima Sedan EX Premium | Navigation System",
       "vin": "KNAGV4LD7L5041882",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/used/1655be52e3e5.html",
       "year": 2020,
@@ -607,7 +607,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 29995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -651,7 +651,7 @@
       "make": "Chevrolet",
       "model": "Blazer EV",
       "condition": "used",
-      "price": 52995.0,
+      "price": 49888.0,
       "price_currency": "CAD"
     },
     {
@@ -673,7 +673,7 @@
       "make": "Genesis",
       "model": "GV80",
       "condition": "used",
-      "price": 94995.0,
+      "price": 89995.0,
       "price_currency": "CAD"
     },
     {
@@ -684,7 +684,7 @@
       "make": "Genesis",
       "model": "GV80",
       "condition": "used",
-      "price": 73888.0,
+      "price": 69888.0,
       "price_currency": "CAD"
     },
     {
@@ -695,7 +695,7 @@
       "make": "Kia",
       "model": "K4",
       "condition": "used",
-      "price": 27795.0,
+      "price": 24888.0,
       "price_currency": "CAD"
     },
     {
@@ -706,7 +706,7 @@
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 28995.0,
+      "price": 28388.0,
       "price_currency": "CAD"
     },
     {
@@ -739,7 +739,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 32995.0,
+      "price": 31795.0,
       "price_currency": "CAD"
     },
     {
@@ -750,7 +750,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 36995.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -772,7 +772,7 @@
       "make": "Mazda",
       "model": "CX-70 MHEV",
       "condition": "used",
-      "price": 37995.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -783,7 +783,7 @@
       "make": "Mitsubishi",
       "model": "Outlander",
       "condition": "used",
-      "price": 36995.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
@@ -794,7 +794,7 @@
       "make": "Toyota",
       "model": "RAV4 Hybrid Hybrid",
       "condition": "used",
-      "price": 39495.0,
+      "price": 38888.0,
       "price_currency": "CAD"
     },
     {
@@ -1817,7 +1817,7 @@
       "make": "Toyota",
       "model": "Sienna HEV",
       "condition": "used",
-      "price": 76795.0,
+      "price": 74388.0,
       "price_currency": "CAD"
     },
     {
