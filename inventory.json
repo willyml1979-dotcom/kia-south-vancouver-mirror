@@ -1,7 +1,7 @@
 {
   "dealership": "Kia South Vancouver",
-  "generated_at": "2026-12-11T00:21:26",
-  "vehicle_count": 256,
+  "generated_at": "2026-12-11T00:40:01",
+  "vehicle_count": 255,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -2416,17 +2416,6 @@
       "name": "2027 Kia Seltos LX | Lane Keeping Assist",
       "vin": "KNDEBCD34V5052313",
       "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/069a5a3e5398.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 32980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos LX | Forward Collision-Avoidance Assist",
-      "vin": "KNDEBCD34V5055664",
-      "url": "https://willyml1979-dotcom.github.io/kia-south-vancouver-mirror/new/3b382819bc6b.html",
       "year": 2027,
       "make": "Kia",
       "model": "Seltos",
